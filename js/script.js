@@ -17,18 +17,18 @@ if (finderForm) {
   const kirokuCatalog = [
     // Anime (7)
     { title: "One Piece", format: "anime", genre: "action fantasy", vibe: "epic", desc: "A young pirate sets sail across uncharted seas to claim the legendary treasure.", image: "images/homePage2.jpg", url: "https://anilist.co/search/anime?search=One%20Piece" },
-    { title: "Solo Leveling", format: "anime", genre: "action fantasy", vibe: "fast-paced", desc: "The world's weakest hunter gains a mysterious system that lets him level up alone.", image: "images/homePage3.jpg", url: "https://anilist.co/search/anime?search=Solo%20Leveling" },
-    { title: "Black Clover", format: "anime", genre: "action fantasy comedy", vibe: "epic", desc: "Born without magic in a magical world, Asta trains relentlessly to become Wizard King.", image: "images/explore1.jpg", url: "https://anilist.co/search/anime?search=Black%20Clover" },
-    { title: "Bleach", format: "anime", genre: "action fantasy", vibe: "epic", desc: "Ichigo Kurosaki inherits the powers of a Soul Reaper to protect the living and the dead.", image: "images/explore2.jpg", url: "https://anilist.co/search/anime?search=Bleach" },
+    { title: "Solo Leveling", format: "anime", genre: "action fantasy", vibe: "fast-paced", desc: "The world's weakest hunter gains a mysterious system that lets him level up alone.", image: "images/homePage3.png", url: "https://anilist.co/search/anime?search=Solo%20Leveling" },
+    { title: "Black Clover", format: "anime", genre: "action fantasy comedy", vibe: "epic", desc: "Born without magic in a magical world, Asta trains relentlessly to become Wizard King.", image: "images/explore1.png", url: "https://anilist.co/search/anime?search=Black%20Clover" },
+    { title: "Bleach", format: "anime", genre: "action fantasy", vibe: "epic", desc: "Ichigo Kurosaki inherits the powers of a Soul Reaper to protect the living and the dead.", image: "images/explore2.png", url: "https://anilist.co/search/anime?search=Bleach" },
     { title: "Frieren: Beyond Journey's End", format: "anime", genre: "fantasy slice of life", vibe: "calm", desc: "An immortal elf mage travels to understand human life after her party's victory ends.", image: "images/explore3.jpg", url: "https://anilist.co/search/anime?search=Frieren" },
     { title: "Steins;Gate", format: "anime", genre: "sci-fi mystery", vibe: "mind-bending", desc: "An eccentric inventor accidentally discovers how to send messages back in time.", image: "images/explore4.jpg", url: "https://anilist.co/search/anime?search=Steins%3BGate" },
     { title: "Horimiya", format: "anime", genre: "romance comedy slice of life", vibe: "calm", desc: "Two classmates discover each other's hidden sides outside of high school.", image: "images/explore5.jpg", url: "https://anilist.co/search/anime?search=Horimiya" },
 
     // Manga (4)
-    { title: "Vagabond", format: "manga", genre: "action", vibe: "dark", desc: "A philosophical journey following swordsman Miyamoto Musashi's pursuit of mastery.", image: "images/homePage4.jpg", url: "https://anilist.co/search/manga?search=Vagabond" },
+    { title: "Vagabond", format: "manga", genre: "action", vibe: "dark", desc: "A philosophical journey following swordsman Miyamoto Musashi's pursuit of mastery.", image: "images/homePage4.png", url: "https://anilist.co/search/manga?search=Vagabond" },
     { title: "Sakamoto Days", format: "manga", genre: "action comedy slice of life", vibe: "fast-paced", desc: "A retired legendary hitman runs a quiet convenience store while dodging assassins.", image: "images/homePage5.jpg", url: "https://anilist.co/search/manga?search=Sakamoto%20Days" },
     { title: "Berserk", format: "manga", genre: "action fantasy", vibe: "dark", desc: "Guts, a lone mercenary branded for sacrifice, battles fate in a dark medieval world.", image: "images/explore6.jpg", url: "https://anilist.co/search/manga?search=Berserk" },
-    { title: "Chainsaw Man", format: "manga", genre: "action fantasy mystery", vibe: "dark", desc: "A debt-ridden teen merges with his devil pet to hunt monsters for survival.", image: "images/explore7.jpg", url: "https://anilist.co/search/manga?search=Chainsaw%20Man" },
+    { title: "Chainsaw Man", format: "manga", genre: "action fantasy mystery", vibe: "dark", desc: "A debt-ridden teen merges with his devil pet to hunt monsters for survival.", image: "images/explore7.png", url: "https://anilist.co/search/manga?search=Chainsaw%20Man" },
 
     // Manhwa (11)
     { title: "The Stellar Swordmaster", format: "manhwa", genre: "action fantasy", vibe: "epic", desc: "A slum boy guided by a mysterious voice rises toward knighthood and honor.", image: "images/homePage6.jpg", url: "https://anilist.co/search/manga?search=The%20Stellar%20Swordmaster" },
