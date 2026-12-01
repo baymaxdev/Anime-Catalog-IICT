@@ -1265,3 +1265,56 @@ html {
     grid-template-columns: 1fr;
   }
 }
+
+/* home page search bar */
+.nav-search {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.nav-search input {
+  background-color: var(--bg-surface);
+  color: var(--text-main);
+  border: 1px solid var(--border-subtle);
+  border-radius: 6px;
+  padding: 0.35rem 0.7rem;
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  width: 145px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.nav-search input:focus {
+  border-color: var(--accent-rose);
+}
+
+.nav-search button {
+  background-color: var(--accent-rose);
+  color: var(--text-dark);
+  border: none;
+  border-radius: 6px;
+  padding: 0.38rem 0.75rem;
+  font-family: var(--font-heading);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.nav-search button:hover {
+  background-color: var(--accent-rose-hover);
+}
+
+@media (max-width: 650px) {
+  .nav-search {
+    width: 100%;
+    margin-top: 0.25rem;
+  }
+
+  .nav-search input {
+    flex: 1;
+    width: auto;
+  }
+}
